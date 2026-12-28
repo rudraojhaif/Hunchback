@@ -1,0 +1,8 @@
+{
+  "name": "hunchback",
+  "version": "0.2.0",
+  "author": { "name": "hunchback contributors" },
+  "license": "MIT",
+  "description": "Autonomous, token-efficient coding: a coordinator/builder workflow with model tiering, briefs, TDD, fresh-eyes review, evidence-based verification, and language-agnostic conventions.",
+  "keywords": ["workflow", "tdd", "code-review", "token-efficiency", "subagents", "conventions"]
+}

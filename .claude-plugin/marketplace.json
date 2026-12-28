@@ -1,0 +1,12 @@
+{
+  "name": "hunchback",
+  "description": "The hunchback plugin for Claude Code.",
+  "owner": { "name": "hunchback contributors" },
+  "plugins": [
+    {
+      "name": "hunchback",
+      "source": "./",
+      "description": "Autonomous, token-efficient coding workflow: plan, delegate, test-first, fresh-eyes review, closure audit."
+    }
+  ]
+}

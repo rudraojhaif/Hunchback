@@ -1,0 +1,6 @@
+# local state and secrets
+data/
+agent-ladders.json
+*.tmp
+.claude/
+.env
